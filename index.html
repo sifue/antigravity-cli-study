@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Deep Blue Aquarium - 3D Generative Art</title>
+    <meta name="description" content="1000匹以上の美しい魚たちが群れを成して泳ぐ、3Dジェネラティブアートのデジタルアクアリウム。マウスクリックで餌を与えるインタラクティブな体験をお楽しみください。" />
+  </head>
+  <body>
+    <header class="sr-only">
+      <h1 id="app-title">Deep Blue Aquarium - 3D Generative Art</h1>
+    </header>
+    <main id="app">
+      <!-- p5.js キャンバスがここに配置される -->
+      <div id="loading-overlay" class="overlay">
+        <p>アクアリウムを構築中...</p>
+      </div>
+      <div id="ui-container">
+        <div class="hud" id="hud-panel">
+          <h2>Deep Blue Aquarium</h2>
+          <p>魚の数: <span id="boid-count">1000</span>体</p>
+          <p>操作: 画面内を<strong>クリック</strong>すると光る餌を与えられます</p>
+        </div>
+      </div>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
